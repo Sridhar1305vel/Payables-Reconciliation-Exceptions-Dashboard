@@ -81,16 +81,6 @@ Built in Power BI on top of `reports/master_reconciliation_export.csv`. Open `Da
 
 Top features driving the Random Forest: duplicate-payment grouping (33%), amount % difference (27%), payment date lag (19%).
 
-## Tableau dashboard
-
-[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/sridhar.velmani/viz/OlistDeliveryandReviews/OlistDeliveryTimingReviewsandOrders)
-
-![Olist delivery timing, reviews and monthly orders](tableau_dashboard.png)
-
-- Orders delivered 3+ days early averaged a 4.30 review score.
-- Orders delivered 8+ days late averaged 1.70.
-- This shows a link between late delivery and low scores; it does not prove the delay caused them.
-
 ## Honest Limitations (and why they're there on purpose)
 
 - **The Random Forest's near-perfect score partly reflects that its features are derived directly from the same signals used to define the anomaly labels** (amount difference, duplicate grouping, date lag). It's a strong classifier on *known* patterns, not proof it discovered hidden fraud signals from scratch — that's exactly why it's paired with Isolation Forest, which gets no such advantage.
