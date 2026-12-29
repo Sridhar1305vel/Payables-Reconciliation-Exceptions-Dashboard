@@ -70,7 +70,7 @@ Run on a 1,200-invoice synthetic dataset with six deliberately planted discrepan
 ## Dashboard
  ![Dashboard Overview](Dashboard/dashboard-overview.png)
 
-Built in Power BI on top of `reports/master_reconciliation_export.csv`. Open `Dashboard/reconciliation_dashboard.pbix.pbix` to explore it live.
+Built in Power BI on top of `reports/master_reconciliation_export.csv`. Open `Dashboard/reconciliation_dashboard.pbix` to explore it live.
 
 | Metric | Isolation Forest | Random Forest |
 |---|---|---|
