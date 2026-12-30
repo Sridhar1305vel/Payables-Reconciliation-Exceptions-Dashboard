@@ -24,6 +24,8 @@ Automated invoice-to-payment reconciliation with rules-based matching and machin
 
 **Be aware:** the data is synthetic, so the accuracy figures show the logic works on known patterns, not how it would perform on a real ledger.
 
+**Management summary:** [5-slide overview](docs/08-management-summary.pdf)
+
 ## The Problem
 
 Companies reconciling invoices against bank/ledger payments manually lose hours to a process that is mostly pattern-matching: does this payment match an invoice, is the amount right, has this already been paid, does anything look off? At scale, mistakes and fraud-like patterns (duplicate payments, orphan transactions) hide in the volume. This is a real, well-established enterprise software category (AP automation / financial close tools).
